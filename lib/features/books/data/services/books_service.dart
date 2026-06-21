@@ -24,6 +24,10 @@ class BooksService {
         'maxResults': ApiConstants.searchPageSize,
         'startIndex': startIndex,
         'printType': 'books',
+        // Prioriza edições em português (app PT-BR), reduzindo traduções e
+        // versões em outros idiomas no meio dos resultados.
+        if (ApiConstants.languageRestriction.isNotEmpty)
+          'langRestrict': ApiConstants.languageRestriction,
       },
       cancelToken: cancelToken,
     );

@@ -30,7 +30,19 @@ class ApiConstants {
 
   /// Quantidade de resultados por página na busca (40 é o máximo da API).
   ///
-  /// Usamos o teto porque a lista é filtrada para apenas livros com ISBN,
-  /// o que reduz a quantidade efetiva exibida.
+  /// Usamos o teto porque a lista é filtrada (ISBN, deduplicação de edições e
+  /// remoção de resumos/guias), o que reduz a quantidade efetiva exibida.
   static const int searchPageSize = 40;
+
+  /// Idioma priorizado na busca (parâmetro `langRestrict` da Google Books).
+  ///
+  /// `pt` cobre tanto pt-BR quanto pt-PT. Esvaziar a string remove a restrição.
+  static const String languageRestriction = 'pt';
+
+  /// Páginas buscadas e agregadas por consulta.
+  ///
+  /// Uma única página (40 itens) costuma ser dominada por edições dos títulos
+  /// mais populares, escondendo outros volumes da mesma franquia. Buscamos
+  /// algumas páginas e deduplicamos entre elas para cobrir a obra inteira.
+  static const int maxSearchPages = 3;
 }
