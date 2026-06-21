@@ -1,0 +1,34 @@
+{
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "bookreview-app-30972",
+          "appId": "1:346674034521:android:6166e6324b5cf1e74f7e48",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "bookreview-app-30972",
+          "configurations": {
+            "android": "1:346674034521:android:6166e6324b5cf1e74f7e48",
+            "ios": "1:346674034521:ios:e764ef839898bf8d4f7e48",
+            "web": "1:346674034521:web:d3b27a8972f14d784f7e48"
+          }
+        }
+      }
+    }
+  },
+  "auth": {
+    "providers": {
+      "emailPassword": true
+    }
+  }
+}
